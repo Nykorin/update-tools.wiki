@@ -1,0 +1,7 @@
+- Downloads are staged next to the installed file, on the same disk, so installing is a rename and a half-written file is never visible. Ctrl+C removes the staged download.
+- An HTTP error page is never installed: downloads fail on any HTTP error.
+- Worlds must be valid zips, archives must contain an AppImage, and ISOs must match their upstream checksum before anything is replaced.
+- The old version is set aside only once the new one has passed those checks, and is put back if the install fails or is interrupted. An interrupted run leaves either the old or the new version, never both and never neither.
+- Ventoy lists every `.iso` on the drive, so staged and set-aside ISOs never end in `.iso`. Free space is checked before an ISO download.
+- `-c` writes nothing at all, not even the date of the check.
+- `update-tools remove` asks before removing anything (on a terminal), and `-c` only lists the files.

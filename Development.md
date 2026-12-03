@@ -24,6 +24,16 @@ Every mode runs the same steps in `process_item` (`lib/items.sh`): load the cfg,
 
 The lookup goes through `resolve_latest_asset` (`lib/managers/common-manager.sh`), which calls the cfg's manager: `NAME_resolve` in `lib/managers/NAME.sh`, plus `NAME_up_to_date` where a manager compares more than the version (github's asset digest, static's size, date and ETag). A new manager is a new file there and its line in `lib/load.sh`.
 
+## Tests
+
+```sh
+tests/run-tests                 # every test, 4 at a time (about 20 s)
+tests/run-tests 'test_make_*'   # only some, by name
+tests/run-tests -h              # the options
+```
+
+Each test runs in a sandbox of its own (a temporary `HOME`, settings file and item folders), so your real AppImages, worlds, ISOs and settings are never touched, and nothing goes to the internet: GitHub and GitLab answers come from a stand-in `curl` (`tests/bin/curl`) that serves fixtures, the other managers use `file://` URLs and a local web server (`python3 -m http.server`). It needs bash, jq, curl and python3; tests that need fzf or shellcheck are skipped without them. A new test is a `test_NAME` function in one of `tests/test-*.sh`, using the helpers in `tests/lib.sh`.
+
 ## Branches
 
 - `main`: the Linux version.

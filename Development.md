@@ -6,7 +6,7 @@ lib/load.sh         loads the shared libraries
 lib/main.sh         the command, the mode loop and the one process_item every mode shares
 lib/menu.sh         the fzf menu
 lib/make.sh         update-tools make: a new item's cfg from a link
-lib/managers.sh     github, gitlab, static, jsonfeed, dirlist, dateprobe
+lib/managers.sh     github, gitlab, forgejo, static, jsonfeed, dirlist, dateprobe
 lib/appimages.sh    AppImage hooks: archives, desktop entries, icons; remove
 lib/apworlds.sh     world hooks: zip checks, release zips with several worlds
 lib/isos.sh         ISO hooks: checksums, free space, "folder"

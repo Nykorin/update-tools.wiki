@@ -49,6 +49,7 @@ Each item has a cfg in its mode's folder, as `.update-tools/db/NAME.json`: a JSO
 |---|---|---|
 | `github` | `repo` (owner/name), and `repo_filename` (a glob) or `repo_regex` (a regex matched against the whole file name) | `allow_prereleases` (`auto`, the default, takes a stable release first; `false`; `true`) |
 | `gitlab` | `repo_url` (the project's gitlab.com address), and `repo_filename` or `repo_regex` | |
+| `forgejo` | `repo_url` (the project's address on a Forgejo or Gitea server: Codeberg, `https://git.es-de.org/application/es-de-frontend`), and `repo_filename` or `repo_regex` | `allow_prereleases`, as for `github` |
 | `static` | `url` (a fixed download; redirects are followed) | |
 | `jsonfeed` | `feed_url`, `channel`, `arch_key`, `download_base` (with `{minor_version}` and `{filename}`) | |
 | `dirlist` | `url` with `*` or `[…]` in folder and file parts, resolved from the server's folder listings | `download_suffix` (SourceForge: `/download`) |

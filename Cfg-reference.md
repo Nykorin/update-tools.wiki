@@ -55,6 +55,8 @@ Each item has a cfg in its mode's folder, as `.update-tools/db/NAME.json`: a JSO
 | `dirlist` | `url` with `*` or `[…]` in folder and file parts, resolved from the server's folder listings | `download_suffix` (SourceForge: `/download`) |
 | `dateprobe` | `url` with `{date}`, for releases with no listing | `probe_days` (how far back to look, default 90) |
 
+A file's name comes from its download URL, with escapes decoded: `My%20App.AppImage` is installed as `My App.AppImage`. Escapes for characters a file name can't hold (`/ \ : * ? " < > | % ` $` and control characters) stay as they are.
+
 ## ISO keys
 
 ISO cfgs also need:

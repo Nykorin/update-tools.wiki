@@ -41,7 +41,11 @@ Each test runs in a sandbox of its own (a temporary `HOME`, settings file and it
 
 ## Changelog
 
-[`CHANGELOG.md`](https://github.com/Nykorin/update-tools/blob/main/CHANGELOG.md) lists every change, and the git history follows the same format back to the first version, with each change credited to the user, Claude or Grok.
+[`CHANGELOG.md`](https://github.com/Nykorin/update-tools/blob/main/CHANGELOG.md) lists every change, one short line each, credited to the user, Claude or Grok; the git history follows the same format back to the first version. The longer entries written up to 2026-12-03, with every detail, are kept in [`CHANGELOG-old.md`](https://github.com/Nykorin/update-tools/blob/main/CHANGELOG-old.md).
+
+## Contributing
+
+[`CONTRIBUTING.md`](https://github.com/Nykorin/update-tools/blob/main/CONTRIBUTING.md) has the rules a change keeps to: the tests, the code style, how output is printed, the safety rules, the changelog format, and the Windows port.
 
 ## Issues
 

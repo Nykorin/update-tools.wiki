@@ -18,6 +18,6 @@ Each item is described by a small JSON config file (a *cfg*) that says where its
 - [[Removing AppImages|Removing-AppImages]]: `update-tools remove`, and the desktop database
 - [[Safety]]: how downloads are checked and installed, and what an interrupted run leaves
 - [[Windows]]: the PowerShell port of the worlds and ISO modes
-- [[Development]]: the source layout and the changelog
+- [[Development]]: the source layout, the tests, the changelog and how to contribute
 
 `update-tools -h` shows a short help, and `update-tools -h TOPIC` one part of it (`modes`, `menu`, `settings`, `remove`, `make` or `all`).

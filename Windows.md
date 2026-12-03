@@ -16,5 +16,7 @@ The differences:
 - `make` leaves out builds for Linux, Mac and ARM, not Windows ones.
 - No colours.
 
+Not ported yet: the `forgejo` manager, `make -o` (replacing a cfg) and the guided `make` (without a link). Known bug: Esc in the menu prints an error before it exits ([issue #2](https://github.com/Nykorin/update-tools/issues/2)).
+
 > [!WARNING]
 > The port was tested with PowerShell 7 on Linux, against the same cases as the bash version, but **not yet on Windows itself** or in Windows PowerShell 5.1. If you try it there, [issue #1](https://github.com/Nykorin/update-tools/issues/1) has the steps, and a report is welcome.
